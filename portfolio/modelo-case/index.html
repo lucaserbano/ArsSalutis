@@ -14,55 +14,38 @@
   <meta property="og:description" content="Case de identidade visual: [especialidade], [cidade].">
   <meta property="og:url" content="https://arsbranding.com.br/portfolio/modelo-case/">
   <meta property="og:image" content="https://arsbranding.com.br/assets/img/og.jpg"><!-- TODO: criar og.jpg 1200×630 -->
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/assets/img/favicon.png" type="image/png">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/img/favicon.png" type="image/png">
   <script>document.documentElement.classList.replace('no-js','js')</script>
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/base.css">
-  <link rel="stylesheet" href="/assets/css/layout.css">
-  <link rel="stylesheet" href="/assets/css/components.css">
-  <link rel="stylesheet" href="/assets/css/motion.css">
-  <script src="/assets/js/menu.js" defer></script>
-  <script src="/assets/js/motion.js" defer></script>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/motion.css">
+  <script src="../../assets/js/menu.js" defer></script>
+  <script src="../../assets/js/motion.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <!-- ============ HEADER ============
-  Mobile: logo à esquerda + botão de menu. Desktop (≥1024): links em linha + CTA.
+  Esquerda: logo + Portfólio + A Ars (em todas as larguras, sem menu hambúrguer).
+  Direita: botão "Agendar diagnóstico" só no desktop (≥1024); no mobile quem faz esse papel é a barra de CTA inferior.
   Motion: some ao rolar para baixo, volta ao rolar para cima (menu.js). -->
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="site-header__logo" href="/" aria-label="Ars, página inicial">
-      <img src="/assets/svg/logo-simplificada.svg" alt="Ars" width="120" height="36">
-    </a>
-    <nav class="nav-desktop" aria-label="Principal">
-      <a href="/portfolio/" aria-current="page">Portfólio</a>
-      <a href="/sobre/">A Ars</a>
-      <a class="btn btn--primary" href="/agendar/">Agendar diagnóstico</a>
-    </nav>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
-      <span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span>
-    </button>
+    <div class="site-header__left">
+      <a class="site-header__logo" href="../../" aria-label="Ars, página inicial">
+        <img src="../../assets/svg/logo-simplificada.svg" alt="Ars" width="120" height="36">
+      </a>
+      <nav class="nav-main" aria-label="Principal">
+        <a href="../../portfolio/" aria-current="page">Portfólio</a>
+        <a href="../../sobre/">A Ars</a>
+      </nav>
+    </div>
+    <a class="btn btn--primary site-header__cta" href="../../agendar/">Agendar diagnóstico</a>
   </div>
 </header>
-
-<!-- Menu mobile em tela cheia. Motion: cortina Pine Teal desce, links em stagger de 40 ms. -->
-<div class="mobile-menu" id="mobile-menu">
-  <nav aria-label="Menu">
-    <ul class="mobile-menu__links" role="list">
-      <li><a href="/portfolio/">Portfólio</a></li>
-      <li><a href="/sobre/">A Ars</a></li>
-    </ul>
-  </nav>
-  <div class="mobile-menu__foot">
-    <a class="btn" href="/agendar/">Agendar diagnóstico</a>
-    <div class="mobile-menu__social">
-      <a href="https://instagram.com/ars.salutis" rel="noopener" target="_blank">Instagram</a>
-      <a href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank">WhatsApp</a>
-    </div>
-  </div>
-</div>
 
 <main id="conteudo">
   <!-- MODELO DE CASE: duplique esta pasta (/portfolio/nome-do-cliente/) para cada projeto.
@@ -71,7 +54,7 @@
   <!-- Hero do case. Motion: imagem com zoom-out sutil ao carregar (reveal). -->
   <section class="section">
     <div class="container stack">
-      <p class="eyebrow"><a href="/portfolio/">← Portfólio</a></p>
+      <p class="eyebrow"><a href="../../portfolio/">← Portfólio</a></p>
       <h1 data-motion="reveal-lines">Dra. Nome<br>Sobrenome</h1>
       <p class="lead">[Frase-síntese do projeto, em uma linha.]</p>
       <div class="wf-img" style="--ratio:16/10" data-motion="reveal">[mockup principal]</div>
@@ -138,8 +121,8 @@
 
   <section class="section section--dark" data-cta-hide-end>
     <div class="container split">
-      <a class="case-card" href="/portfolio/modelo-case/"><span class="eyebrow">Próximo case</span><h3>Dr. Nome Sobrenome →</h3></a>
-      <p><a class="btn btn--primary" href="/agendar/">Quero uma marca assim</a></p>
+      <a class="case-card" href="../../portfolio/modelo-case/"><span class="eyebrow">Próximo case</span><h3>Dr. Nome Sobrenome →</h3></a>
+      <p><a class="btn btn--primary" href="../../agendar/">Quero uma marca assim</a></p>
     </div>
   </section>
 </main>
@@ -150,17 +133,17 @@
   <div class="container">
     <div class="site-footer__grid">
       <div class="site-footer__brand stack">
-        <img src="/assets/svg/logo-brasao-claro.svg" alt="Ars, Branding na Saúde" width="128" height="128" loading="lazy">
+        <img src="../../assets/svg/logo-brasao-claro.svg" alt="Ars, Branding na Saúde" width="128" height="128" loading="lazy">
         <p class="display">Vita brevis, ars longa.</p>
         <p>Curitiba (PR) · atendimento em todo o Brasil.</p>
       </div>
       <nav aria-label="Rodapé">
         <ul>
-          <li><a href="/#servicos">Serviços</a></li>
-          <li><a href="/portfolio/">Portfólio</a></li>
-          <li><a href="/#metodo">Método</a></li>
-          <li><a href="/sobre/">A Ars</a></li>
-          <li><a href="/agendar/">Agendar diagnóstico</a></li>
+          <li><a href="../../#servicos">Serviços</a></li>
+          <li><a href="../../portfolio/">Portfólio</a></li>
+          <li><a href="../../#metodo">Método</a></li>
+          <li><a href="../../sobre/">A Ars</a></li>
+          <li><a href="../../agendar/">Agendar diagnóstico</a></li>
         </ul>
       </nav>
       <ul>
@@ -172,14 +155,14 @@
     <div class="site-footer__legal">
       <p>Ars Salutis · CNPJ 00.000.000/0000-00 <!-- TODO --></p>
       <p>Responsável técnico: Dr. Lucas Erbano · CRM-PR 45.976 · RQE 39.554</p>
-      <p><a href="/privacidade/">Política de privacidade</a> · © <span data-year>2027</span> Ars</p>
+      <p><a href="../../privacidade/">Política de privacidade</a> · © <span data-year>2027</span> Ars</p>
     </div>
   </div>
 </footer>
 
 <!-- Barra de CTA (só mobile): aparece depois do hero, some quando o #contato entra na tela. -->
 <div class="cta-bar" aria-label="Ações rápidas">
-  <a class="btn btn--primary" href="/agendar/">Agendar diagnóstico</a>
+  <a class="btn btn--primary" href="../../agendar/">Agendar diagnóstico</a>
   <a class="cta-bar__wa" href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank" aria-label="Conversar no WhatsApp">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
   </a>

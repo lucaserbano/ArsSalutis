@@ -1,32 +1,11 @@
-/* MENU — menu mobile, header que se esconde ao rolar, barra de CTA inferior */
+/* MENU — header que se esconde ao rolar e barra de CTA inferior (mobile) */
 (() => {
-  const root = document.documentElement;
-  const toggle = document.querySelector('.menu-toggle');
-  const menu = document.getElementById('mobile-menu');
-
-  // Menu mobile
-  if (toggle && menu) {
-    const setOpen = (open) => {
-      root.classList.toggle('menu-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
-      menu.toggleAttribute('inert', !open);
-    };
-    menu.setAttribute('inert', '');
-    menu.querySelectorAll('.mobile-menu__links a').forEach((a, i) => a.style.setProperty('--i', i));
-    toggle.addEventListener('click', () => setOpen(!root.classList.contains('menu-open')));
-    menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
-  }
-
   // Header: some ao descer, volta ao subir
   const header = document.querySelector('.site-header');
   let lastY = window.scrollY;
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
-    if (header && !root.classList.contains('menu-open')) {
-      header.classList.toggle('is-hidden', y > lastY && y > 120);
-    }
+    if (header) header.classList.toggle('is-hidden', y > lastY && y > 120);
     lastY = y;
   }, { passive: true });
 
