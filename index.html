@@ -87,118 +87,103 @@
 
 <main id="conteudo">
 
-  <!-- ============ 0 · HERO ============
-    Objetivo: o diferencial em 3 segundos ("feito por médico") + CTA.
-    Motion: o "A" e o ramo de louro se desenham em traço SVG (data-motion="draw", ≤1,2 s);
-            depois o título sobe linha a linha (reveal-lines) e os botões aparecem (reveal).
-    Imagem: símbolo A + louro (Logo-símbolo.svg), convertido em paths de traço para animar. -->
-  <section class="hero container" id="hero" data-cta-hide-start>
-    <div class="hero__inner">
-      <div class="hero__mark wf-img" style="--ratio:1" data-motion="reveal">[símbolo A + louro, animação de traço]</div>
-      <p class="eyebrow" data-motion="reveal">Branding na Saúde</p>
-      <h1 data-motion="reveal-lines">Sua marca,<br>pensada por quem<br>é da medicina.</h1>
-      <p class="lead" data-motion="reveal" style="--i:2">Estratégia, conteúdo e identidade visual com ética médica desde o primeiro rascunho, sem você precisar revisar cada post.</p>
+  <!-- ============ HERO ============
+    Vídeo de apresentação da marca ao fundo (PENDÊNCIA) e texto por cima.
+    Vídeo: <video autoplay muted loop playsinline poster="..."> com versão leve para mobile
+    (≤ 2–3 MB, 720p). Com prefers-reduced-motion, mostrar só o poster.
+    Motion: título sobe linha a linha (reveal-lines); subtítulo e botões em reveal. -->
+  <section class="hero hero--video" id="hero" data-cta-hide-start>
+    <div class="hero__media wf-img" aria-hidden="true">[vídeo de apresentação da marca (pendência)]</div>
+    <div class="container hero__inner">
+      <h1 data-motion="reveal-lines">Lapidar: revelar o valor<br>que já existe.</h1>
+      <p class="lead" data-motion="reveal" style="--i:2">Somos médicos que sabem como criar, posicionar e destacar a sua marca.</p>
       <div class="btn-row" data-motion="reveal" style="--i:3">
-        <a class="btn btn--primary" href="#contato">Agendar diagnóstico <span class="btn__leaf" aria-hidden="true">❧</span></a>
-        <a class="btn btn--ghost" href="/portfolio/">Ver portfólio</a>
+        <a class="btn btn--primary" href="/portfolio/">Veja meu portfólio <span class="btn__leaf" aria-hidden="true">❧</span></a>
+        <a class="btn btn--ghost" href="#duvidas">Tire suas dúvidas</a>
       </div>
     </div>
-    <p class="hero__scroll" aria-hidden="true">↓ role</p>
   </section>
 
   <!-- Divisor: faixa de meandro que se desenha com a rolagem -->
   <div class="container"><div class="meander" data-motion="meander" aria-hidden="true"></div></div>
 
-  <!-- ============ 1 · MOMENTO ============
-    Objetivo: identificação. Gatilhos da jornada (saída da residência).
-    Motion: título reveal-lines; cards reveal em sequência (--i). -->
-  <section class="section" id="momento">
+  <!-- ============ O QUE A ARS FAZ (serviços) ============
+    4 boxes, sem preço. Motion: cards reveal em sequência. -->
+  <section class="section" id="servicos">
     <div class="container">
       <div class="section__head">
-        <p class="eyebrow">O seu momento</p>
-        <h2 data-motion="reveal-lines">Saindo da residência<br>e começando a carreira?</h2>
+        <h2 data-motion="reveal-lines">O que a Ars faz por você</h2>
       </div>
-      <ol class="grid grid--3" role="list">
-        <li class="card" data-motion="reveal" style="--i:0"><span class="card__num">I</span><h3>Muitos colegas no mesmo lugar</h3><p>Formação de qualidade não aparece sozinha. Você precisa mostrá-la, e com cuidado para não se expor do jeito errado.</p></li>
-        <li class="card" data-motion="reveal" style="--i:1"><span class="card__num">II</span><h3>Perfil parado</h3><p>Já tentou postar sozinho, não sabe se usa o perfil pessoal ou cria um profissional, ou simplesmente não sabe por onde começar.</p></li>
-        <li class="card" data-motion="reveal" style="--i:2"><span class="card__num">III</span><h3>Agência que você precisa revisar</h3><p>Conteúdo raso, genérico, com promoção forçada, e você corrigindo a parte técnica de cada post.</p></li>
-      </ol>
+      <div class="grid grid--2">
+        <article class="card card--service" data-motion="reveal" style="--i:0">
+          <h3>Gestão de marca (branding) e Identidade Visual</h3>
+          <p>A marca engloba todos os pontos de contato entre você e seu cliente. A marca transmite a sua essência, ela é como você é percebido pelo público. Para isso, trabalhamos com:</p>
+          <ul>
+            <li>Auditoria e diagnóstico da sua fase atual</li>
+            <li>Definição de posicionamento e voz</li>
+            <li><strong>Identidade visual:</strong> o que as pessoas enxergam da sua marca – logo, cores, tipografia, estampas, ilustrações.</li>
+            <li><strong>Experiência digital:</strong> assinatura de email, otimização do perfil do Instagram (definição de bio, destaques, fixados), otimização do perfil do WhatsApp Business.</li>
+            <li><strong>Impressos e objetos:</strong> mostramos como sua identidade visual pode ser aplicada no mundo físico por meio de carimbo, cartões de visita, receituário, cordão de crachá, bolsa de medicamentos, fachada do consultório.</li>
+          </ul>
+        </article>
+        <article class="card card--service" data-motion="reveal" style="--i:1">
+          <h3>Conteúdo editorial</h3>
+          <p>Traçamos as linhas editoriais do seu perfil tendo em mente os objetivos principais de cada publicação.</p>
+          <p>Escrevemos cada um dos textos da sua publicação, incluindo a parte técnica/médica (afinal, também somos médicos).</p>
+        </article>
+        <article class="card card--service" data-motion="reveal" style="--i:2">
+          <h3>Fotografia</h3>
+          <p>Sessão de fotografias com direção, pensada no seu posicionamento. Direção de arte e poses para você transmitir aquilo que precisa sem precisar dizer nada.</p>
+        </article>
+        <article class="card card--service" data-motion="reveal" style="--i:3">
+          <h3>Webdesign</h3>
+          <p>Criamos o site da sua marca com base no nosso estudo e na identidade visual, aplicando a linguagem certa nos textos das páginas.</p>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- ============ 2 · DIFERENCIAL ============
-    Objetivo: responder "qual a diferença de uma agência comum?".
-    Motion: estátua (Asclépio) com parallax leve (data-motion="parallax", ~12%); itens reveal. -->
+  <!-- ============ FEITO POR MÉDICOS ============
+    Responde "qual a diferença de uma agência comum?".
+    Motion: estátua (Asclépio) com parallax leve (~12%); textos em reveal. -->
   <section class="section section--dark" id="diferencial">
     <div class="container split">
       <div class="wf-img" style="--ratio:3/4" data-motion="parallax" data-amount="0.12">[ilustração: Asclépio / coluna grega]</div>
       <div class="stack">
-        <p class="eyebrow">Feito por médico</p>
-        <h2 data-motion="reveal-lines">Conteúdo relevante<br><em class="ital">de olhos fechados.</em></h2>
-        <ul class="stack" role="list">
-          <li data-motion="reveal" style="--i:0"><h3>O conteúdo técnico chega pronto</h3><p>Quem escreve é da medicina. Você não precisa revisar cada post.</p></li>
-          <li data-motion="reveal" style="--i:1"><h3>Ética médica desde o primeiro rascunho</h3><p>Cada peça é pensada dentro da Resolução CFM nº 2.336/2023.</p></li>
-          <li data-motion="reveal" style="--i:2"><h3>Para o paciente se identificar</h3><p>Design e texto sem promoção forçada, nada de sorriso em tema de doença grave.</p></li>
-          <li data-motion="reveal" style="--i:3"><h3>Entregas redondas, no prazo</h3><p>Responsabilidade com o que está em contrato.</p></li>
-        </ul>
+        <h2 data-motion="reveal-lines">Feito por médicos</h2>
+        <p class="lead" data-motion="reveal">O conteúdo técnico das publicações já está pronto, porque foi feito e revisado por um médico. Você não precisa revisar cada publicação.</p>
+        <div class="stack" data-motion="reveal" style="--i:1">
+          <h3>Conteúdo relevante para o seu paciente, na medida certa.</h3>
+          <p>Os textos são compatíveis com o que você entrega aos pacientes, sem promoção forçada ou conteúdos genéricos.</p>
+          <p>Nada de fotos com sorriso em temas de doença grave. Nada de termos semiológicos com que o paciente não se identifica.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 3 · SERVIÇOS ============
-    Objetivo: oferta clara, sem preço. 2 principais + 1 complementar. NÃO listar edição de vídeo.
-    Motion: cards reveal em sequência. -->
-  <section class="section" id="servicos">
+  <!-- ============ QUAL O PERIGO ============
+    Identificação com as dores. Motion: título reveal-lines; cards reveal em sequência. -->
+  <section class="section" id="perigo">
     <div class="container">
       <div class="section__head">
-        <p class="eyebrow">Serviços</p>
-        <h2 data-motion="reveal-lines">O que a Ars faz</h2>
+        <h2 data-motion="reveal-lines">Qual o perigo de não ter<br>a nossa ajuda?</h2>
       </div>
-      <div class="grid grid--3">
-        <article class="card card--service" data-motion="reveal" style="--i:0">
-          <span class="tag">Principal</span>
-          <h3>Gestão de marca e identidade visual</h3>
-          <p>Do posicionamento ao logo, uma marca que transmite quem você é.</p>
-          <ul>
-            <li>Diagnóstico e posicionamento</li>
-            <li>Manual de marca (voz, tom, arquétipos)</li>
-            <li>Logo, cores, tipografia e estampas</li>
-            <li>Bio, destaques e fixados do Instagram</li>
-            <li>Mockups e aplicações (cartão, receituário…)</li>
-          </ul>
-        </article>
-        <article class="card card--service" data-motion="reveal" style="--i:1">
-          <span class="tag">Principal</span>
-          <h3>Estratégia editorial</h3>
-          <p>Linha editorial e copy de cada peça, com profundidade técnica.</p>
-          <ul>
-            <li>Linhas editoriais</li>
-            <li>Temas e textos de 9 publicações</li>
-            <li>Arte feita por designer parceiro</li>
-          </ul>
-        </article>
-        <article class="card card--service" data-motion="reveal" style="--i:2">
-          <span class="tag">Complementar</span>
-          <h3>Fotografia</h3>
-          <p>Sessão com direção pensada no seu posicionamento: autoridade, proximidade e naturalidade.</p>
-          <ul>
-            <li>Direção de fotos e poses</li>
-            <li>Fotos editadas</li>
-          </ul>
-        </article>
-      </div>
-      <p class="wf-note">Os valores são apresentados na conversa de diagnóstico.</p>
+      <ol class="grid grid--3" role="list">
+        <li class="card" data-motion="reveal" style="--i:0"><span class="card__num">I</span><h3>Muitos dos seus colegas estão na mesma situação</h3><p>A sua formação de qualidade não aparece sozinha aos pacientes. Você precisa mostrá-la da forma certa, com cuidado e ética, para se destacar positivamente.</p></li>
+        <li class="card" data-motion="reveal" style="--i:1"><span class="card__num">II</span><h3>Ficar estagnado</h3><p>Tentativas de publicar conteúdo sozinho, dúvidas se usa o perfil pessoal para promover o trabalho ou se cria um novo perfil profissional no Instagram, ou simplesmente não saber por onde começar.</p></li>
+        <li class="card" data-motion="reveal" style="--i:2"><span class="card__num">III</span><h3>Trabalhar com agências sem formação médica</h3><p>Você sente que o conteúdo das publicações não é feito para você e sua especialidade. Você sente que é algo mais raso, genérico e sem a experiência e vivência da área que você tem. Além disso, você precisa revisar 100% das publicações criadas pelos outros.</p></li>
+      </ol>
     </div>
   </section>
 
-  <!-- ============ 4 · PORTFÓLIO (destaque) ============
-    Objetivo: prova. 2 ou 3 cases reais (com autorização do cliente).
+  <!-- ============ PORTFÓLIO (destaque) ============
+    2 ou 3 cases reais (com autorização do cliente).
     Motion: imagem revelada de baixo para cima (data-motion="clip"). -->
   <section class="section section--alt" id="portfolio">
     <div class="container">
       <div class="section__head">
         <p class="eyebrow">Portfólio</p>
-        <h2 data-motion="reveal-lines">Marcas que já<br>saíram do papel</h2>
+        <h2 data-motion="reveal-lines">Marcas que já se<br>posicionam no mundo</h2>
       </div>
       <div class="grid grid--2">
         <a class="case-card" href="/portfolio/modelo-case/">
@@ -216,60 +201,44 @@
     </div>
   </section>
 
-  <!-- ============ 5 · MÉTODO ============
-    Objetivo: reduzir a incerteza, mostrando o caminho do diagnóstico ao lançamento.
+  <!-- ============ MÉTODO ============
     Motion: a linha vertical (ou espiral áurea, no design) se preenche com a rolagem;
             cada etapa "acende" ao ser alcançada (data-motion="steps"). -->
   <section class="section" id="metodo">
     <div class="container">
       <div class="section__head">
-        <p class="eyebrow">Método</p>
-        <h2 data-motion="reveal-lines">Do diagnóstico<br>ao lançamento</h2>
+        <h2 data-motion="reveal-lines">Como a Ars te leva<br>até o lançamento</h2>
       </div>
       <ol class="steps" role="list" data-motion="steps">
-        <li class="step"><h3>Diagnóstico</h3><p>Uma conversa sobre o seu momento, os seus objetivos e o que já existe. Depois, você recebe a proposta com pacote, prazos e resultados esperados.</p></li>
-        <li class="step"><h3>Branding 101</h3><p>Contrato assinado e formulário de imersão: sua história, sua especialidade, seus pacientes.</p></li>
-        <li class="step"><h3>Produção</h3><p>Manual de marca, identidade visual, mockups e sessão de fotos.</p></li>
-        <li class="step"><h3>Aprovação</h3><p>Você revisa a marca, não o conteúdo técnico: manual completo, linhas editoriais, bio e fotos.</p></li>
-        <li class="step"><h3>Lançamento</h3><p>Site, vídeo de inauguração da identidade e copy das primeiras publicações.</p></li>
+        <li class="step"><h3>Auditoria e diagnóstico</h3><p>Uma conversa sobre o seu momento, os seus objetivos e o que já existe. Depois, você recebe a nossa proposta com prazos e resultados esperados.</p></li>
+        <li class="step"><h3>Branding 101</h3><p>Uma vez com o contrato assinado, vamos a fundo na sua história, especialidade e pacientes por meio de um questionário.</p></li>
+        <li class="step"><h3>Produção</h3><p>Realizamos a sessão de fotos e trabalhamos nas definições da marca e identidade visual, além do site e mockups.</p></li>
+        <li class="step"><h3>Aprovação</h3><p>Você revisa o nosso trabalho, fazemos ajustes, e te entregamos o manual completo da marca, linhas editoriais, temas de publicação e arquivos finais em diversos formatos, prontos para usar.</p></li>
+        <li class="step"><h3>Lançamento</h3><p>Programamos a inauguração do site, vídeo de apresentação da marca e conteúdo escrito das primeiras publicações.</p></li>
       </ol>
     </div>
   </section>
 
-  <!-- ============ 6 · QUEM CONDUZ ============
-    Objetivo: provar o "feito por médico" sem transformar o site em perfil pessoal.
+  <!-- ============ QUEM CONDUZ ============
     Motion: foto com parallax leve; texto reveal. -->
   <section class="section section--alt" id="quem-conduz">
     <div class="container split split--reverse">
       <div class="wf-img" style="--ratio:4/5" data-motion="parallax" data-amount="0.08">[foto discreta do Lucas]</div>
       <div class="stack" data-motion="reveal">
         <p class="eyebrow">Quem conduz</p>
-        <h2>Um médico atrás de cada marca</h2>
-        <p>A Ars é conduzida por Lucas Erbano, médico com residência em clínica médica, que fotografa desde 2019 e produz conteúdo para médicos desde 2023.</p>
-        <p class="tag">CRM-PR 45.976 · RQE 39.554</p>
+        <h2>Um médico conduzindo cada parte do processo</h2>
+        <p>A Ars foi fundada por Lucas Olandoski Erbano, médico com residência de Clínica Médica (2021-2023), que fotografa profissionalmente desde 2019 e produz conteúdo para médicos desde 2023.</p>
+        <p class="tag">CRM-PR 45.976 | RQE 39.554</p>
         <p><a href="/sobre/">Conheça a Ars →</a></p>
       </div>
     </div>
   </section>
 
-  <!-- ============ 7 · ÉTICA ============
-    Objetivo: confiança. Selo circular "Vita brevis, ars longa".
-    Motion: o selo gira devagar acompanhando a rolagem (data-motion="spin-scroll"). -->
-  <section class="section section--dark" id="etica">
-    <div class="container split">
-      <div class="seal" data-motion="spin-scroll" aria-hidden="true">[selo circular<br>VITA BREVIS, ARS LONGA]</div>
-      <div class="stack" data-motion="reveal">
-        <h2>Dentro da ética médica.<br>Sempre.</h2>
-        <p>Cada peça segue a Resolução CFM nº 2.336/2023 e o Manual de Publicidade Médica: identificação com CRM e RQE, sem sensacionalismo e sem promessa de resultado.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 8 · DEPOIMENTOS ============
+  <!-- ============ DEPOIMENTOS ============
     Oculta até haver depoimentos autorizados: remova o atributo "hidden". -->
   <section class="section" id="depoimentos" hidden>
     <div class="container">
-      <div class="section__head"><p class="eyebrow">Depoimentos</p><h2>Quem já tem uma marca Ars</h2></div>
+      <div class="section__head"><h2>Quem já tem uma marca Ars</h2></div>
       <figure class="stack" data-motion="reveal">
         <blockquote class="quote">“Sei de olhos fechados que o conteúdo que ele vai produzir é relevante.”</blockquote>
         <figcaption class="tag">Dra. Nome · Especialidade · CRM</figcaption>
@@ -277,32 +246,29 @@
     </div>
   </section>
 
-  <!-- ============ 9 · DÚVIDAS (FAQ) ============
-    Objetivo: tratar as objeções da jornada. <details> nativo (acessível, sem JS).
-    Motion: altura animada onde houver suporte; o "+" vira "×". -->
+  <!-- ============ DÚVIDAS (FAQ) ============
+    <details> nativo (acessível, sem JS). Motion: altura animada onde houver suporte; o "+" vira "×". -->
   <section class="section" id="duvidas">
     <div class="container">
       <div class="section__head"><p class="eyebrow">Dúvidas</p><h2 data-motion="reveal-lines">Perguntas frequentes</h2></div>
       <div class="faq">
-        <details><summary>Vale investir agora, no começo da carreira?</summary><div><p>[resposta: a marca é o que diferencia você dos colegas que saem da residência ao mesmo tempo; o investimento é feito uma vez e o trabalho fica com você por anos.]</p></div></details>
-        <details><summary>Vou precisar revisar o conteúdo técnico?</summary><div><p>[resposta: não. Quem escreve é médico, e você aprova a marca e o tom, não a parte técnica.]</p></div></details>
-        <details><summary>Qual a diferença para uma agência de marketing?</summary><div><p>[resposta: estratégia e copy feitas por médico, ética desde o rascunho, nada de conteúdo genérico de IA.]</p></div></details>
-        <details><summary>Vocês atendem fora de Curitiba?</summary><div><p>[resposta: sim, todo o Brasil. A fotografia presencial é combinada à parte.]</p></div></details>
-        <details><summary>Quanto tempo leva?</summary><div><p>[resposta: prazo médio do projeto.]</p></div></details>
-        <details><summary>Vocês gravam e editam vídeos?</summary><div><p>[resposta: o foco da Ars é estratégia, marca e conteúdo; gravação e edição de vídeos não fazem parte dos serviços.]</p></div></details>
+        <details><summary>Vale investir numa marca no começo da carreira?</summary><div><p>A sua marca existe desde sempre. Todas as suas ações contribuem para a sua imagem diante dos outros. Adiar o processo de divulgar a sua marca profissional dá margem para os colegas, na mesma situação, se destacarem no seu nicho.</p></div></details>
+        <details><summary>Vou precisar revisar o conteúdo técnico?</summary><div><p>Você poderá modificar e aprimorar os conteúdos com a sua experiência, mas não precisará aprovar a parte técnica dos textos de publicação.</p></div></details>
+        <details><summary>Qual a diferença da Ars para uma agência de marketing?</summary><div><p>Conosco, a estratégia e o conteúdo técnico são feitos por alguém que já esteve na sua situação.</p></div></details>
+        <details><summary>Vocês atendem fora de Curitiba?</summary><div><p>Sim, nossos serviços são para profissionais de todo o Brasil. A fotografia presencial, no entanto, é feita em Curitiba-PR.</p></div></details>
+        <details><summary>Quanto tempo leva?</summary><div><p>A duração de cada projeto é única, uma vez que as atividades são personalizadas, feitas de forma intencional para você. Mas, considerando um projeto de gestão de marca, identidade visual, fotografia e conteúdo editorial (9 publicações), o período entre todas as etapas do projeto é de 4-6 semanas.</p></div></details>
       </div>
     </div>
   </section>
 
-  <!-- ============ 10 · CONTATO / AGENDA ============
-    Objetivo: conversão. Agenda embutida; WhatsApp como alternativa.
+  <!-- ============ CONTATO / AGENDA ============
+    Agenda embutida; WhatsApp como alternativa.
     Quando esta seção entra na tela, a barra de CTA inferior some (data-cta-hide-end). -->
   <section class="section section--alt" id="contato" data-cta-hide-end>
     <div class="container stack">
       <div class="section__head">
-        <p class="eyebrow">Próximo passo</p>
-        <h2 data-motion="reveal-lines">Agende sua conversa<br>de diagnóstico</h2>
-        <p>Escolha o melhor horário. São 30 minutos para entender o seu momento, sem compromisso.</p>
+        <h2 data-motion="reveal-lines">Qual o seu melhor horário?</h2>
+        <p>Agende sua conversa inicial. São 30 minutos para entendermos os seus objetivos e expectativas.</p>
       </div>
       <!-- Agenda embutida (Cal.com inline). Troque CAL_LINK pelo seu link, ex.: "ars/diagnostico".
            Doc: https://cal.com/docs/core-features/embed -->
