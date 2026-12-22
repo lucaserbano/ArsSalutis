@@ -1,0 +1,77 @@
+/* ==========================================================================
+   TOKENS — Ars
+   Valores da marca já declarados. O wireframe usa só os tokens "--wf-*"
+   (cinza). Quando começar o design, troque o MAPEAMENTO SEMÂNTICO no fim
+   deste arquivo (--bg, --fg, --accent...) pelas cores da marca.
+   ========================================================================== */
+:root {
+  /* Paleta principal (Guia de Marca) */
+  --pine-teal: #004137;
+  --pine-teal-2: #024a40;
+  --pine-teal-3: #035c4c;
+  --powder-petal: #f1decf;
+  --powder-petal-2: #e8c1aa;
+  --powder-petal-3: #f5c2a5;
+  --verdigris: #15998c;
+  --verdigris-light: #33e0ce;
+  --black: #000000;
+  --black-2: #252524;
+  --black-3: #333332;
+
+  /* Tipografia (Canto: títulos · Open Sans: texto).
+     Canto precisa de licença web → hospedar em /assets/fonts (woff2). */
+  --font-display: "Canto", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Open Sans", system-ui, -apple-system, sans-serif;
+
+  /* Escala fluida, mobile first */
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-lg: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  --fs-xl: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+  --fs-2xl: clamp(2rem, 1.4rem + 3vw, 3.5rem);
+  --fs-hero: clamp(2.5rem, 1.6rem + 4.5vw, 5rem);
+
+  /* Espaçamentos (progressão aprox. φ) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.618rem;
+  --sp-6: 2.618rem;
+  --sp-7: 4.236rem;
+  --sp-8: 6.854rem;
+
+  --gutter: 1.25rem;
+  --max-w: 72rem;
+  --radius: 2px;
+  --header-h: 4rem;
+  --ctabar-h: 4.5rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 200ms;
+  --dur: 500ms;
+  --dur-slow: 900ms;
+  --stagger: 40ms;
+
+  /* Wireframe (cinza) */
+  --wf-bg: #fafafa;
+  --wf-bg-alt: #ececec;
+  --wf-block: #d4d4d4;
+  --wf-line: #bdbdbd;
+  --wf-fg: #1a1a1a;
+  --wf-muted: #6b6b6b;
+  --wf-dark: #2b2b2b;
+
+  /* === MAPEAMENTO SEMÂNTICO (troque aqui ao começar o design) === */
+  --bg: var(--wf-bg);           /* design: var(--powder-petal) */
+  --bg-alt: var(--wf-bg-alt);   /* design: #fff ou petal mais claro */
+  --bg-dark: var(--wf-dark);    /* design: var(--pine-teal) */
+  --fg: var(--wf-fg);           /* design: var(--pine-teal) */
+  --fg-on-dark: #fff;           /* design: var(--powder-petal) */
+  --muted: var(--wf-muted);
+  --accent: var(--wf-fg);       /* design: var(--verdigris) */
+  --line: var(--wf-line);
+}

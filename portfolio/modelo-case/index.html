@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dra. Nome · Case · Ars Branding na Saúde</title>
+  <meta name="description" content="Case de identidade visual: [especialidade], [cidade].">
+  <link rel="canonical" href="https://arsbranding.com.br/portfolio/modelo-case/">
+  <meta name="theme-color" content="#004137">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ars · Branding na Saúde">
+  <meta property="og:title" content="Dra. Nome · Case · Ars Branding na Saúde">
+  <meta property="og:description" content="Case de identidade visual: [especialidade], [cidade].">
+  <meta property="og:url" content="https://arsbranding.com.br/portfolio/modelo-case/">
+  <meta property="og:image" content="https://arsbranding.com.br/assets/img/og.jpg"><!-- TODO: criar og.jpg 1200×630 -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon.png" type="image/png">
+  <script>document.documentElement.classList.replace('no-js','js')</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/motion.css">
+  <script src="/assets/js/menu.js" defer></script>
+  <script src="/assets/js/motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ HEADER ============
+  Mobile: logo à esquerda + botão de menu. Desktop (≥1024): links em linha + CTA.
+  Motion: some ao rolar para baixo, volta ao rolar para cima (menu.js). -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="/" aria-label="Ars, página inicial">
+      <img src="/assets/svg/logo-simplificada.svg" alt="Ars" width="120" height="36">
+    </a>
+    <nav class="nav-desktop" aria-label="Principal">
+      <a href="/#servicos">Serviços</a>
+      <a href="/portfolio/" aria-current="page">Portfólio</a>
+      <a href="/#metodo">Método</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/#duvidas">Dúvidas</a>
+      <a class="btn btn--primary" href="/agendar/">Agendar diagnóstico</a>
+    </nav>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+      <span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu mobile em tela cheia. Motion: cortina Pine Teal desce, links em stagger de 40 ms. -->
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu">
+    <ul class="mobile-menu__links" role="list">
+      <li><a href="/#servicos">Serviços</a></li>
+      <li><a href="/portfolio/">Portfólio</a></li>
+      <li><a href="/#metodo">Método</a></li>
+      <li><a href="/sobre/">Sobre</a></li>
+      <li><a href="/#duvidas">Dúvidas</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="btn" href="/agendar/">Agendar diagnóstico</a>
+    <div class="mobile-menu__social">
+      <a href="https://instagram.com/ars.salutis" rel="noopener" target="_blank">Instagram</a>
+      <a href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<main id="conteudo">
+  <!-- MODELO DE CASE: duplique esta pasta (/portfolio/nome-do-cliente/) para cada projeto.
+       Lembre: autorização do cliente; identificação com CRM/RQE quando citar especialidade. -->
+
+  <!-- Hero do case. Motion: imagem com zoom-out sutil ao carregar (reveal). -->
+  <section class="section">
+    <div class="container stack">
+      <p class="eyebrow"><a href="/portfolio/">← Portfólio</a></p>
+      <h1 data-motion="reveal-lines">Dra. Nome<br>Sobrenome</h1>
+      <p class="lead">[Frase-síntese do projeto, em uma linha.]</p>
+      <div class="wf-img" style="--ratio:16/10" data-motion="reveal">[mockup principal]</div>
+      <dl class="case-facts">
+        <div><dt>Especialidade</dt><dd>Cardiologia</dd></div>
+        <div><dt>Cidade</dt><dd>Curitiba (PR)</dd></div>
+        <div><dt>Serviços</dt><dd>Marca, identidade visual, fotografia</dd></div>
+        <div><dt>Ano</dt><dd>2027</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose" data-motion="reveal">
+      <h2>Contexto e desafio</h2>
+      <p>[Momento do médico, o que incomodava, o que precisava comunicar.]</p>
+      <h2>Posicionamento</h2>
+      <p class="quote">“[Frase-chave do posicionamento.]”</p>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container stack">
+      <h2>Identidade visual</h2>
+      <div class="grid grid--2">
+        <div class="wf-img" data-motion="clip">[logo e variações]</div>
+        <div class="wf-img" data-motion="clip">[paleta de cores]</div>
+        <div class="wf-img" data-motion="clip">[tipografia]</div>
+        <div class="wf-img" data-motion="clip">[estampas]</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container stack">
+      <h2>Aplicações</h2>
+      <div class="wf-img" style="--ratio:16/9" data-motion="clip">[mockups: cartão, receituário, Instagram]</div>
+      <div class="grid grid--2">
+        <div class="wf-img" style="--ratio:4/5" data-motion="clip">[mockup]</div>
+        <div class="wf-img" style="--ratio:4/5" data-motion="clip">[mockup]</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container stack">
+      <h2>Fotografia</h2>
+      <div class="grid grid--3">
+        <div class="wf-img" style="--ratio:4/5" data-motion="clip">[foto]</div>
+        <div class="wf-img" style="--ratio:4/5" data-motion="clip">[foto]</div>
+        <div class="wf-img" style="--ratio:4/5" data-motion="clip">[foto]</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <figure class="stack" data-motion="reveal">
+        <blockquote class="quote">“[Depoimento do cliente.]”</blockquote>
+        <figcaption class="tag">Dra. Nome · Cardiologista · CRM-UF 00.000 · RQE 00.000</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--dark" data-cta-hide-end>
+    <div class="container split">
+      <a class="case-card" href="/portfolio/modelo-case/"><span class="eyebrow">Próximo case</span><h3>Dr. Nome Sobrenome →</h3></a>
+      <p><a class="btn btn--primary" href="/agendar/">Quero uma marca assim</a></p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============
+  Logo brasão + lema; navegação; contato; dados legais (responsável técnico). -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand stack">
+        <img src="/assets/svg/logo-brasao-claro.svg" alt="Ars, Branding na Saúde" width="128" height="128" loading="lazy">
+        <p class="display">Vita brevis, ars longa.</p>
+        <p>Curitiba (PR) · atendimento em todo o Brasil.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="/#servicos">Serviços</a></li>
+          <li><a href="/portfolio/">Portfólio</a></li>
+          <li><a href="/#metodo">Método</a></li>
+          <li><a href="/sobre/">Sobre</a></li>
+          <li><a href="/agendar/">Agendar diagnóstico</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://instagram.com/ars.salutis" rel="noopener" target="_blank">Instagram @ars.salutis</a></li>
+        <li><a href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank">WhatsApp</a></li>
+        <li><a href="mailto:EMAIL_DA_MARCA">EMAIL_DA_MARCA</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__legal">
+      <p>Ars Salutis · CNPJ 00.000.000/0000-00 <!-- TODO --></p>
+      <p>Responsável técnico: Dr. Lucas Erbano · CRM-PR 45.976 · RQE 39.554</p>
+      <p><a href="/privacidade/">Política de privacidade</a> · © <span data-year>2027</span> Ars</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra de CTA (só mobile): aparece depois do hero, some quando o #contato entra na tela. -->
+<div class="cta-bar" aria-label="Ações rápidas">
+  <a class="btn btn--primary" href="/agendar/">Agendar diagnóstico</a>
+  <a class="cta-bar__wa" href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank" aria-label="Conversar no WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>

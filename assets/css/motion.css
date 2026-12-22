@@ -1,0 +1,36 @@
+/* MOTION — estados iniciais/finais. motion.js adiciona .is-in quando o elemento entra na tela.
+   A classe .js no <html> garante que, sem JavaScript, tudo aparece normalmente. */
+
+/* reveal: sobe e aparece */
+.js [data-motion="reveal"] { opacity: 0; transform: translateY(24px); transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out); transition-delay: calc(var(--i, 0) * 80ms); }
+.js [data-motion="reveal"].is-in { opacity: 1; transform: none; }
+
+/* reveal-lines: cada linha do título sobe por trás de uma máscara.
+   motion.js envolve as linhas (separadas por <br> ou pelo atributo data-lines) em .line > span */
+.js [data-motion="reveal-lines"] .line { display: block; overflow: hidden; padding-bottom: 0.08em; }
+.js [data-motion="reveal-lines"] .line > span { display: block; transform: translateY(110%); transition: transform var(--dur-slow) var(--ease-out); transition-delay: calc(var(--i, 0) * 90ms); }
+.js [data-motion="reveal-lines"].is-in .line > span { transform: none; }
+
+/* draw: traço SVG se desenha (logo/louro do hero). Use em <path> com pathLength="1". */
+.js [data-motion="draw"] path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.2s var(--ease-in-out); }
+.js [data-motion="draw"].is-in path { stroke-dashoffset: 0; }
+
+/* clip: imagem revelada de baixo para cima (cards do portfólio) */
+.js [data-motion="clip"] { clip-path: inset(100% 0 0 0); transition: clip-path var(--dur-slow) var(--ease-in-out); }
+.js [data-motion="clip"].is-in { clip-path: inset(0 0 0 0); }
+
+/* meander: faixa grega "se desenha" na horizontal acompanhando a rolagem */
+[data-motion="meander"] { transform-origin: left; transform: scaleX(var(--p, 1)); }
+.js [data-motion="meander"] { --p: 0; }
+
+/* parallax e spin-scroll: motion.js define --y e --r a partir da rolagem */
+[data-motion="parallax"] { transform: translate3d(0, var(--y, 0), 0); will-change: transform; }
+[data-motion="spin-scroll"] { transform: rotate(var(--r, 0deg)); }
+
+/* Acessibilidade: sem movimento para quem pede */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; transition-delay: 0s !important; }
+  .js [data-motion] , .js [data-motion] .line > span { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  .js [data-motion="draw"] path { stroke-dashoffset: 0; }
+}

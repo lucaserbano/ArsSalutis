@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ars · Branding na Saúde | Estúdio de marcas para médicos</title>
+  <meta name="description" content="Estratégia, conteúdo e identidade visual para médicos, pensados por um médico. Ética médica desde o primeiro rascunho, sem você precisar revisar.">
+  <link rel="canonical" href="https://arsbranding.com.br/">
+  <meta name="theme-color" content="#004137">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ars · Branding na Saúde">
+  <meta property="og:title" content="Ars · Branding na Saúde | Estúdio de marcas para médicos">
+  <meta property="og:description" content="Estratégia, conteúdo e identidade visual para médicos, pensados por um médico. Ética médica desde o primeiro rascunho, sem você precisar revisar.">
+  <meta property="og:url" content="https://arsbranding.com.br/">
+  <meta property="og:image" content="https://arsbranding.com.br/assets/img/og.jpg"><!-- TODO: criar og.jpg 1200×630 -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon.png" type="image/png">
+  <script>document.documentElement.classList.replace('no-js','js')</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/motion.css">
+  <script src="/assets/js/menu.js" defer></script>
+  <script src="/assets/js/motion.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Ars · Branding na Saúde",
+    "alternateName": "Ars Salutis",
+    "description": "Estúdio de marcas para médicos: estratégia, conteúdo e identidade visual pensados por um médico.",
+    "url": "https://arsbranding.com.br",
+    "logo": "https://arsbranding.com.br/favicon.svg",
+    "areaServed": "BR",
+    "address": { "@type": "PostalAddress", "addressLocality": "Curitiba", "addressRegion": "PR", "addressCountry": "BR" },
+    "sameAs": ["https://instagram.com/ars.salutis"],
+    "founder": { "@type": "Person", "name": "Lucas Erbano", "jobTitle": "Médico" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ HEADER ============
+  Mobile: logo à esquerda + botão de menu. Desktop (≥1024): links em linha + CTA.
+  Motion: some ao rolar para baixo, volta ao rolar para cima (menu.js). -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="/" aria-label="Ars, página inicial">
+      <img src="/assets/svg/logo-simplificada.svg" alt="Ars" width="120" height="36">
+    </a>
+    <nav class="nav-desktop" aria-label="Principal">
+      <a href="/#servicos">Serviços</a>
+      <a href="/portfolio/">Portfólio</a>
+      <a href="/#metodo">Método</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/#duvidas">Dúvidas</a>
+      <a class="btn btn--primary" href="/agendar/">Agendar diagnóstico</a>
+    </nav>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+      <span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu mobile em tela cheia. Motion: cortina Pine Teal desce, links em stagger de 40 ms. -->
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu">
+    <ul class="mobile-menu__links" role="list">
+      <li><a href="/#servicos">Serviços</a></li>
+      <li><a href="/portfolio/">Portfólio</a></li>
+      <li><a href="/#metodo">Método</a></li>
+      <li><a href="/sobre/">Sobre</a></li>
+      <li><a href="/#duvidas">Dúvidas</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="btn" href="/agendar/">Agendar diagnóstico</a>
+    <div class="mobile-menu__social">
+      <a href="https://instagram.com/ars.salutis" rel="noopener" target="_blank">Instagram</a>
+      <a href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<main id="conteudo">
+
+  <!-- ============ 0 · HERO ============
+    Objetivo: o diferencial em 3 segundos ("feito por médico") + CTA.
+    Motion: o "A" e o ramo de louro se desenham em traço SVG (data-motion="draw", ≤1,2 s);
+            depois o título sobe linha a linha (reveal-lines) e os botões aparecem (reveal).
+    Imagem: símbolo A + louro (Logo-símbolo.svg), convertido em paths de traço para animar. -->
+  <section class="hero container" id="hero" data-cta-hide-start>
+    <div class="hero__inner">
+      <div class="hero__mark wf-img" style="--ratio:1" data-motion="reveal">[símbolo A + louro, animação de traço]</div>
+      <p class="eyebrow" data-motion="reveal">Branding na Saúde</p>
+      <h1 data-motion="reveal-lines">Sua marca,<br>pensada por quem<br>é da medicina.</h1>
+      <p class="lead" data-motion="reveal" style="--i:2">Estratégia, conteúdo e identidade visual com ética médica desde o primeiro rascunho, sem você precisar revisar cada post.</p>
+      <div class="btn-row" data-motion="reveal" style="--i:3">
+        <a class="btn btn--primary" href="#contato">Agendar diagnóstico <span class="btn__leaf" aria-hidden="true">❧</span></a>
+        <a class="btn btn--ghost" href="/portfolio/">Ver portfólio</a>
+      </div>
+    </div>
+    <p class="hero__scroll" aria-hidden="true">↓ role</p>
+  </section>
+
+  <!-- Divisor: faixa de meandro que se desenha com a rolagem -->
+  <div class="container"><div class="meander" data-motion="meander" aria-hidden="true"></div></div>
+
+  <!-- ============ 1 · MOMENTO ============
+    Objetivo: identificação. Gatilhos da jornada (saída da residência).
+    Motion: título reveal-lines; cards reveal em sequência (--i). -->
+  <section class="section" id="momento">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">O seu momento</p>
+        <h2 data-motion="reveal-lines">Saindo da residência<br>e começando a carreira?</h2>
+      </div>
+      <ol class="grid grid--3" role="list">
+        <li class="card" data-motion="reveal" style="--i:0"><span class="card__num">I</span><h3>Muitos colegas no mesmo lugar</h3><p>Formação de qualidade não aparece sozinha. Você precisa mostrá-la, e com cuidado para não se expor do jeito errado.</p></li>
+        <li class="card" data-motion="reveal" style="--i:1"><span class="card__num">II</span><h3>Perfil parado</h3><p>Já tentou postar sozinho, não sabe se usa o perfil pessoal ou cria um profissional, ou simplesmente não sabe por onde começar.</p></li>
+        <li class="card" data-motion="reveal" style="--i:2"><span class="card__num">III</span><h3>Agência que você precisa revisar</h3><p>Conteúdo raso, genérico, com promoção forçada, e você corrigindo a parte técnica de cada post.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 2 · DIFERENCIAL ============
+    Objetivo: responder "qual a diferença de uma agência comum?".
+    Motion: estátua (Asclépio) com parallax leve (data-motion="parallax", ~12%); itens reveal. -->
+  <section class="section section--dark" id="diferencial">
+    <div class="container split">
+      <div class="wf-img" style="--ratio:3/4" data-motion="parallax" data-amount="0.12">[ilustração: Asclépio / coluna grega]</div>
+      <div class="stack">
+        <p class="eyebrow">Feito por médico</p>
+        <h2 data-motion="reveal-lines">Conteúdo relevante<br><em class="ital">de olhos fechados.</em></h2>
+        <ul class="stack" role="list">
+          <li data-motion="reveal" style="--i:0"><h3>O conteúdo técnico chega pronto</h3><p>Quem escreve é da medicina. Você não precisa revisar cada post.</p></li>
+          <li data-motion="reveal" style="--i:1"><h3>Ética médica desde o primeiro rascunho</h3><p>Cada peça é pensada dentro da Resolução CFM nº 2.336/2023.</p></li>
+          <li data-motion="reveal" style="--i:2"><h3>Para o paciente se identificar</h3><p>Design e texto sem promoção forçada, nada de sorriso em tema de doença grave.</p></li>
+          <li data-motion="reveal" style="--i:3"><h3>Entregas redondas, no prazo</h3><p>Responsabilidade com o que está em contrato.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3 · SERVIÇOS ============
+    Objetivo: oferta clara, sem preço. 2 principais + 1 complementar. NÃO listar edição de vídeo.
+    Motion: cards reveal em sequência. -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Serviços</p>
+        <h2 data-motion="reveal-lines">O que a Ars faz</h2>
+      </div>
+      <div class="grid grid--3">
+        <article class="card card--service" data-motion="reveal" style="--i:0">
+          <span class="tag">Principal</span>
+          <h3>Gestão de marca e identidade visual</h3>
+          <p>Do posicionamento ao logo, uma marca que transmite quem você é.</p>
+          <ul>
+            <li>Diagnóstico e posicionamento</li>
+            <li>Manual de marca (voz, tom, arquétipos)</li>
+            <li>Logo, cores, tipografia e estampas</li>
+            <li>Bio, destaques e fixados do Instagram</li>
+            <li>Mockups e aplicações (cartão, receituário…)</li>
+          </ul>
+        </article>
+        <article class="card card--service" data-motion="reveal" style="--i:1">
+          <span class="tag">Principal</span>
+          <h3>Estratégia editorial</h3>
+          <p>Linha editorial e copy de cada peça, com profundidade técnica.</p>
+          <ul>
+            <li>Linhas editoriais</li>
+            <li>Temas e textos de 9 publicações</li>
+            <li>Arte feita por designer parceiro</li>
+          </ul>
+        </article>
+        <article class="card card--service" data-motion="reveal" style="--i:2">
+          <span class="tag">Complementar</span>
+          <h3>Fotografia</h3>
+          <p>Sessão com direção pensada no seu posicionamento: autoridade, proximidade e naturalidade.</p>
+          <ul>
+            <li>Direção de fotos e poses</li>
+            <li>Fotos editadas</li>
+          </ul>
+        </article>
+      </div>
+      <p class="wf-note">Os valores são apresentados na conversa de diagnóstico.</p>
+    </div>
+  </section>
+
+  <!-- ============ 4 · PORTFÓLIO (destaque) ============
+    Objetivo: prova. 2 ou 3 cases reais (com autorização do cliente).
+    Motion: imagem revelada de baixo para cima (data-motion="clip"). -->
+  <section class="section section--alt" id="portfolio">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Portfólio</p>
+        <h2 data-motion="reveal-lines">Marcas que já<br>saíram do papel</h2>
+      </div>
+      <div class="grid grid--2">
+        <a class="case-card" href="/portfolio/modelo-case/">
+          <div class="wf-img" data-motion="clip">[mockup principal · case 1]</div>
+          <h3>Dra. Nome Sobrenome</h3>
+          <p class="case-card__meta">Cardiologia · Identidade visual completa</p>
+        </a>
+        <a class="case-card" href="/portfolio/modelo-case/">
+          <div class="wf-img" data-motion="clip">[mockup principal · case 2]</div>
+          <h3>Dr. Nome Sobrenome</h3>
+          <p class="case-card__meta">Hematologia · Identidade visual completa</p>
+        </a>
+      </div>
+      <p style="margin-top:var(--sp-5)"><a class="btn btn--ghost" href="/portfolio/">Ver todos os projetos</a></p>
+    </div>
+  </section>
+
+  <!-- ============ 5 · MÉTODO ============
+    Objetivo: reduzir a incerteza, mostrando o caminho do diagnóstico ao lançamento.
+    Motion: a linha vertical (ou espiral áurea, no design) se preenche com a rolagem;
+            cada etapa "acende" ao ser alcançada (data-motion="steps"). -->
+  <section class="section" id="metodo">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Método</p>
+        <h2 data-motion="reveal-lines">Do diagnóstico<br>ao lançamento</h2>
+      </div>
+      <ol class="steps" role="list" data-motion="steps">
+        <li class="step"><h3>Diagnóstico</h3><p>Uma conversa sobre o seu momento, os seus objetivos e o que já existe. Depois, você recebe a proposta com pacote, prazos e resultados esperados.</p></li>
+        <li class="step"><h3>Branding 101</h3><p>Contrato assinado e formulário de imersão: sua história, sua especialidade, seus pacientes.</p></li>
+        <li class="step"><h3>Produção</h3><p>Manual de marca, identidade visual, mockups e sessão de fotos.</p></li>
+        <li class="step"><h3>Aprovação</h3><p>Você revisa a marca, não o conteúdo técnico: manual completo, linhas editoriais, bio e fotos.</p></li>
+        <li class="step"><h3>Lançamento</h3><p>Site, vídeo de inauguração da identidade e copy das primeiras publicações.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 6 · QUEM CONDUZ ============
+    Objetivo: provar o "feito por médico" sem transformar o site em perfil pessoal.
+    Motion: foto com parallax leve; texto reveal. -->
+  <section class="section section--alt" id="quem-conduz">
+    <div class="container split split--reverse">
+      <div class="wf-img" style="--ratio:4/5" data-motion="parallax" data-amount="0.08">[foto discreta do Lucas]</div>
+      <div class="stack" data-motion="reveal">
+        <p class="eyebrow">Quem conduz</p>
+        <h2>Um médico atrás de cada marca</h2>
+        <p>A Ars é conduzida por Lucas Erbano, médico com residência em clínica médica, que fotografa desde 2019 e produz conteúdo para médicos desde 2023.</p>
+        <p class="tag">CRM-PR 45.976 · RQE 39.554</p>
+        <p><a href="/sobre/">Conheça a Ars →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7 · ÉTICA ============
+    Objetivo: confiança. Selo circular "Vita brevis, ars longa".
+    Motion: o selo gira devagar acompanhando a rolagem (data-motion="spin-scroll"). -->
+  <section class="section section--dark" id="etica">
+    <div class="container split">
+      <div class="seal" data-motion="spin-scroll" aria-hidden="true">[selo circular<br>VITA BREVIS, ARS LONGA]</div>
+      <div class="stack" data-motion="reveal">
+        <h2>Dentro da ética médica.<br>Sempre.</h2>
+        <p>Cada peça segue a Resolução CFM nº 2.336/2023 e o Manual de Publicidade Médica: identificação com CRM e RQE, sem sensacionalismo e sem promessa de resultado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 8 · DEPOIMENTOS ============
+    Oculta até haver depoimentos autorizados: remova o atributo "hidden". -->
+  <section class="section" id="depoimentos" hidden>
+    <div class="container">
+      <div class="section__head"><p class="eyebrow">Depoimentos</p><h2>Quem já tem uma marca Ars</h2></div>
+      <figure class="stack" data-motion="reveal">
+        <blockquote class="quote">“Sei de olhos fechados que o conteúdo que ele vai produzir é relevante.”</blockquote>
+        <figcaption class="tag">Dra. Nome · Especialidade · CRM</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 9 · DÚVIDAS (FAQ) ============
+    Objetivo: tratar as objeções da jornada. <details> nativo (acessível, sem JS).
+    Motion: altura animada onde houver suporte; o "+" vira "×". -->
+  <section class="section" id="duvidas">
+    <div class="container">
+      <div class="section__head"><p class="eyebrow">Dúvidas</p><h2 data-motion="reveal-lines">Perguntas frequentes</h2></div>
+      <div class="faq">
+        <details><summary>Vale investir agora, no começo da carreira?</summary><div><p>[resposta: a marca é o que diferencia você dos colegas que saem da residência ao mesmo tempo; o investimento é feito uma vez e o trabalho fica com você por anos.]</p></div></details>
+        <details><summary>Vou precisar revisar o conteúdo técnico?</summary><div><p>[resposta: não. Quem escreve é médico, e você aprova a marca e o tom, não a parte técnica.]</p></div></details>
+        <details><summary>Qual a diferença para uma agência de marketing?</summary><div><p>[resposta: estratégia e copy feitas por médico, ética desde o rascunho, nada de conteúdo genérico de IA.]</p></div></details>
+        <details><summary>Vocês atendem fora de Curitiba?</summary><div><p>[resposta: sim, todo o Brasil. A fotografia presencial é combinada à parte.]</p></div></details>
+        <details><summary>Quanto tempo leva?</summary><div><p>[resposta: prazo médio do projeto.]</p></div></details>
+        <details><summary>Vocês gravam e editam vídeos?</summary><div><p>[resposta: o foco da Ars é estratégia, marca e conteúdo; gravação e edição de vídeos não fazem parte dos serviços.]</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10 · CONTATO / AGENDA ============
+    Objetivo: conversão. Agenda embutida; WhatsApp como alternativa.
+    Quando esta seção entra na tela, a barra de CTA inferior some (data-cta-hide-end). -->
+  <section class="section section--alt" id="contato" data-cta-hide-end>
+    <div class="container stack">
+      <div class="section__head">
+        <p class="eyebrow">Próximo passo</p>
+        <h2 data-motion="reveal-lines">Agende sua conversa<br>de diagnóstico</h2>
+        <p>Escolha o melhor horário. São 30 minutos para entender o seu momento, sem compromisso.</p>
+      </div>
+      <!-- Agenda embutida (Cal.com inline). Troque CAL_LINK pelo seu link, ex.: "ars/diagnostico".
+           Doc: https://cal.com/docs/core-features/embed -->
+      <div class="scheduler wf-img" id="cal-inline" style="--ratio:auto">[agenda Cal.com: escolha de dia e horário]</div>
+      <script>
+        /* Descomente quando tiver o CAL_LINK:
+        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+        Cal("init", { origin: "https://cal.com" });
+        document.getElementById("cal-inline").className = "scheduler";
+        document.getElementById("cal-inline").textContent = "";
+        Cal("inline", { elementOrSelector: "#cal-inline", calLink: "CAL_LINK", layout: "month_view" });
+        Cal("ui", { hideEventTypeDetails: false, layout: "month_view" });
+        */
+      </script>
+      <p class="wf-note">Prefere conversar antes? <a href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank">Chame no WhatsApp</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============
+  Logo brasão + lema; navegação; contato; dados legais (responsável técnico). -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand stack">
+        <img src="/assets/svg/logo-brasao-claro.svg" alt="Ars, Branding na Saúde" width="128" height="128" loading="lazy">
+        <p class="display">Vita brevis, ars longa.</p>
+        <p>Curitiba (PR) · atendimento em todo o Brasil.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="/#servicos">Serviços</a></li>
+          <li><a href="/portfolio/">Portfólio</a></li>
+          <li><a href="/#metodo">Método</a></li>
+          <li><a href="/sobre/">Sobre</a></li>
+          <li><a href="/agendar/">Agendar diagnóstico</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://instagram.com/ars.salutis" rel="noopener" target="_blank">Instagram @ars.salutis</a></li>
+        <li><a href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank">WhatsApp</a></li>
+        <li><a href="mailto:EMAIL_DA_MARCA">EMAIL_DA_MARCA</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__legal">
+      <p>Ars Salutis · CNPJ 00.000.000/0000-00 <!-- TODO --></p>
+      <p>Responsável técnico: Dr. Lucas Erbano · CRM-PR 45.976 · RQE 39.554</p>
+      <p><a href="/privacidade/">Política de privacidade</a> · © <span data-year>2027</span> Ars</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra de CTA (só mobile): aparece depois do hero, some quando o #contato entra na tela. -->
+<div class="cta-bar" aria-label="Ações rápidas">
+  <a class="btn btn--primary" href="/agendar/">Agendar diagnóstico</a>
+  <a class="cta-bar__wa" href="https://wa.me/WHATSAPP_NUMERO?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ars" rel="noopener" target="_blank" aria-label="Conversar no WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>

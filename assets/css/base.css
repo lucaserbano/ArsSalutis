@@ -1,0 +1,64 @@
+/* BASE — reset, tipografia, utilitários do wireframe */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+img, svg, video, iframe { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
+
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h1 { font-size: var(--fs-hero); }
+h2 { font-size: var(--fs-2xl); }
+h3 { font-size: var(--fs-xl); }
+p { max-width: 62ch; text-wrap: pretty; }
+em.ital { font-family: var(--font-display); font-style: italic; font-weight: 700; }
+
+.eyebrow {
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+.lead { font-size: var(--fs-lg); font-weight: 300; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.skip-link {
+  position: absolute; left: var(--sp-4); top: -100px; z-index: 100;
+  background: var(--fg); color: var(--bg); padding: var(--sp-2) var(--sp-4);
+}
+.skip-link:focus { top: var(--sp-4); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Wireframe: blocos que marcam lugar de imagem/ilustração */
+.wf-img {
+  background: var(--wf-block);
+  border: 1px dashed var(--wf-muted);
+  display: grid; place-items: center; text-align: center;
+  padding: var(--sp-4);
+  font-size: var(--fs-xs); color: var(--wf-muted);
+  aspect-ratio: var(--ratio, 4 / 3);
+  width: 100%;
+}
+.wf-note {
+  font-size: var(--fs-xs); color: var(--wf-muted);
+  border-left: 2px solid var(--wf-line); padding-left: var(--sp-3);
+  margin-top: var(--sp-4);
+}
